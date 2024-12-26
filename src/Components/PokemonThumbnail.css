@@ -1,0 +1,13 @@
+.pokemon-container{
+    display: grid;
+    margin: 20px;
+    padding: 20px;
+    }
+    
+    img{
+      width: 20%;
+    }
+
+    .thumb-container{
+        max-width: 50%;
+    }
