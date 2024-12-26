@@ -5,3 +5,18 @@ body{
 h1{
   margin: 20px;
 }
+
+.all-container{
+  display: flex;
+  flex-wrap: wrap;
+}
+
+button{
+  margin: 10px;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.load-more{
+  margin: 5%;
+}

@@ -33,7 +33,7 @@ const PokemonThumbnail = ({
             <img src={image} alt={name} />
             <div className="detail-wrapper">
                 <h3>{name.toUpperCase()}</h3>
-                <small>Type : {type}</small>
+                <h4>Type: {type}</h4>
                 <button className="pokeinfo"
                     onClick={() => setShow(!show)}>
                     {
